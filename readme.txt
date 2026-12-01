@@ -2,9 +2,9 @@
 Contributors: svenl77, konradS, themekraft, buddyforms, gfirem, camiloluna
 Tags: forms, frontend, custom fields, submission, buddypress
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.23-beta.1
+Stable tag: 1.3.23
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,11 @@ For forms that create Posts or Pages, the free version of BuddyForms is enough. 
 3. Submitted entry view
 
 == Changelog ==
+= 1.3.23 - 1 Dec 2026 =
+* Fixed PHP warnings on ACF form elements that have no field group or field selected.
+* Updated the plugin description and FAQ, and added a link to the BuddyForms documentation.
+* Tested up to WordPress 7.2.
+
 = 1.3.22 - 18 Nov 2026 =
 * Fixed a notice about a script with unregistered dependencies on every front-end page: the add-on script now only loads on pages with a BuddyForms form.
 * Removed unused code that tried to load the Freemius SDK from an old BuddyForms location.
